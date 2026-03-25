@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Saq.backend/Saq.backend.csproj" Id="9df2d047-f1cf-43de-a302-5c5be84e5b05" />
+  <Project Path="Saq.Frontend/Saq.Frontend.csproj" Id="87c0a3cc-1f47-4994-81e1-0b86cd0f47d8" />
+</Solution>
